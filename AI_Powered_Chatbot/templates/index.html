@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BrightPath | AI Support Chatbot</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-icon">✦</span><div><strong>BrightPath</strong><small>Learning Support</small></div></div>
+      <div class="side-card">
+        <span class="online-dot"></span><strong>Assistant online</strong>
+        <p>Ask questions about courses, fees, timings and more.</p>
+      </div>
+      <div class="sidebar-note"><strong>Project features</strong><ul><li>NLP-based FAQ matching</li><li>Conversation logging</li><li>SQLite database</li></ul></div>
+      <div class="sidebar-footer">Python Developer Internship Project</div>
+    </aside>
+    <section class="chat-panel">
+      <header class="chat-header">
+        <div class="avatar">AI</div>
+        <div><h1>Support Assistant</h1><p><span class="online-dot"></span> Typically replies instantly</p></div>
+        <button id="historyButton" class="history-button" type="button">View history</button>
+      </header>
+      <div id="messages" class="messages" aria-live="polite">
+        <div class="message-row bot-row"><div class="bubble bot-bubble">Hi there! 👋 I'm the BrightPath support assistant. What would you like to know?</div></div>
+      </div>
+      <div class="suggestions">
+        <button type="button" data-question="What courses do you offer?">Available courses</button>
+        <button type="button" data-question="What are your working hours?">Working hours</button>
+        <button type="button" data-question="Will I get a certificate?">Certificate</button>
+      </div>
+      <form id="chatForm" class="composer">
+        <input id="messageInput" type="text" maxlength="500" placeholder="Type your message..." autocomplete="off" required>
+        <button id="sendButton" type="submit" aria-label="Send message">➤</button>
+      </form>
+      <p class="disclaimer">Demo chatbot: answers are sample information, not official organization policies.</p>
+    </section>
+  </main>
+  <div id="historyModal" class="modal hidden">
+    <div class="modal-card">
+      <div class="modal-heading"><h2>Recent conversations</h2><button id="closeHistory" type="button">✕</button></div>
+      <div id="historyContent" class="history-content">Loading...</div>
+    </div>
+  </div>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

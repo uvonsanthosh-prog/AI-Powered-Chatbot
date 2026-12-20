@@ -1,0 +1,54 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "questions": ["hello", "hi", "hey", "good morning", "good evening", "how are you"],
+      "answer": "Hello! Welcome to BrightPath Learning Support. How can I help you today?"
+    },
+    {
+      "tag": "courses",
+      "questions": ["what courses do you offer", "which courses are available", "tell me about your courses", "do you teach python", "available programming courses"],
+      "answer": "We offer beginner-friendly courses in Python, Java, Web Development, and Data Science. Contact our team for the latest course list."
+    },
+    {
+      "tag": "fees",
+      "questions": ["what is the course fee", "how much does it cost", "tell me the fees", "course price", "is there a fee"],
+      "answer": "Course fees depend on the selected program and duration. Please contact our support team for the current fee details."
+    },
+    {
+      "tag": "duration",
+      "questions": ["how long is the course", "course duration", "how many months", "when will the course finish"],
+      "answer": "Course duration varies by program. Most introductory programs are designed to be completed over several weeks. Please ask our team about a specific course."
+    },
+    {
+      "tag": "timings",
+      "questions": ["what are your working hours", "when are you open", "support timings", "class timings", "when can i contact you"],
+      "answer": "Our sample support hours are Monday to Saturday, 9:00 AM to 6:00 PM. Please confirm the current schedule with the organization."
+    },
+    {
+      "tag": "certificate",
+      "questions": ["will i get a certificate", "do you provide certificates", "course completion certificate", "how can i get my certificate"],
+      "answer": "A course-completion certificate may be provided after meeting the program requirements. Please confirm the exact eligibility rules with the course team."
+    },
+    {
+      "tag": "contact",
+      "questions": ["how can i contact support", "contact details", "phone number", "email address", "how do i reach you"],
+      "answer": "Please use the official contact details published by your training organization. This demonstration chatbot does not use a real support phone number or email."
+    },
+    {
+      "tag": "refund",
+      "questions": ["can i get a refund", "refund policy", "how do i cancel", "i want to cancel my course"],
+      "answer": "Refund and cancellation rules depend on the organization's policy. Please contact the administration team before making a cancellation request."
+    },
+    {
+      "tag": "thanks",
+      "questions": ["thank you", "thanks", "that helped", "thanks a lot"],
+      "answer": "You're welcome! I'm happy to help. Is there anything else you'd like to know?"
+    },
+    {
+      "tag": "goodbye",
+      "questions": ["bye", "goodbye", "see you later", "talk to you later"],
+      "answer": "Goodbye! Thank you for chatting with BrightPath Learning Support. Have a great day!"
+    }
+  ]
+}
